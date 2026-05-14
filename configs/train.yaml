@@ -1,0 +1,47 @@
+# 模具MES微缩Transformer小模型 - 训练配置
+
+# 继承基础配置
+defaults:
+  - base
+
+model:
+  vocab_size: 8192
+  d_model: 128
+  n_heads: 4
+  n_kv_heads: 2          # GQA: KV头数，减少KV缓存
+  n_layers: 4
+  seq_len: 256
+  dropout: 0.1
+  tie_word_embeddings: true
+  rope_theta: 1000000.0
+
+training:
+  batch_size: 8
+  epochs: 50
+  learning_rate: 3.0e-4
+  weight_decay: 0.01
+  grad_clip_norm: 1.0
+  warmup_steps: 100
+  scheduler: "cosine"
+  early_stopping:
+    patience: 10
+    min_delta: 0.001
+
+  checkpoint:
+    save_every_n_epochs: 10
+    save_best: true
+
+  validation:
+    split_ratio: 0.1
+    eval_every_n_epochs: 5
+
+paths:
+  raw_data: "data/raw/corpus.jsonl"
+  processed_data: "data/processed/cleaned_corpus.jsonl"
+  tokenizer_save: "checkpoints/tokenizer.pkl"
+  model_save: "checkpoints/best_model.pth"
+  last_model_save: "checkpoints/last_model.pth"
+  log_dir: "logs"
+
+device: "auto"
+seed: 42

@@ -1,0 +1,91 @@
+{"task": "route", "mold_type": "塑胶模", "cavity": "1腔", "material": "S136", "output": "CNC粗加工→CNC精加工→热处理→磨削→EDM放电→抛光→钳工组装→试模"}
+{"task": "issue", "symptom": "刀具磨损", "process": "CNC粗加工", "mold_type": "五金模", "output": "切削时间过长、冷却液不足|处理建议|更换新刀具、检查冷却系统"}
+{"task": "hours", "mold_type": "五金模", "process": "钳工组装", "output": "4小时"}
+{"task": "hours", "mold_type": "五金模", "process": "磨削", "output": "4小时"}
+{"task": "route", "mold_type": "压铸模", "cavity": "8腔", "material": "2344", "output": "CNC粗加工→热处理→CNC精加工→EDM放电→线切割→钳工组装→试模"}
+{"task": "issue", "symptom": "机台故障", "process": "EDM放电", "mold_type": "塑胶模", "output": "电极损耗严重、电源模块异常|处理建议|更换电极、检修电源模块"}
+{"task": "hours", "mold_type": "压铸模", "process": "CNC粗加工", "output": "8小时"}
+{"task": "hours", "mold_type": "塑胶模", "process": "CNC粗加工", "output": "5小时"}
+{"task": "route", "mold_type": "五金模", "cavity": "2腔", "material": "718", "output": "CNC粗加工→热处理→线切割→钳工组装→试模"}
+{"task": "issue", "symptom": "尺寸偏差", "process": "线切割", "mold_type": "压铸模", "output": "钼丝损耗、编程补偿值错误|处理建议|更换钼丝、重新计算补偿值"}
+{"task": "route", "mold_type": "压铸模", "cavity": "1腔", "material": "2344", "output": "CNC粗加工→热处理→CNC精加工→线切割→钳工组装→试模"}
+{"task": "issue", "symptom": "崩刀", "process": "CNC粗加工", "mold_type": "五金模", "output": "刀具材质不符、切削速度过快|处理建议|更换适配刀具、降低切削速度"}
+{"task": "issue", "symptom": "刀具磨损", "process": "CNC精加工", "mold_type": "压铸模", "output": "切削参数过激进、刀具涂层脱落|处理建议|优化切削参数、更换涂层刀具"}
+{"task": "issue", "symptom": "表面粗糙", "process": "抛光", "mold_type": "塑胶模", "output": "砂纸粒度选择不当、抛光方向混乱|处理建议|更换合适砂纸、统一抛光方向"}
+{"task": "issue", "symptom": "试模飞边", "mold_type": "压铸模", "output": "模具温度过低、浇注速度过快|处理建议|提高模温、调整浇注参数"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "2腔", "material": "2738", "output": "CNC粗加工→CNC精加工→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "8腔", "material": "718", "output": "CNC粗加工→线切割→抛光→钳工组装→试模"}
+{"task": "hours", "mold_type": "塑胶模", "process": "线切割", "output": "4小时"}
+{"task": "issue", "symptom": "尺寸偏差", "process": "CNC精加工", "mold_type": "五金模", "output": "刀具磨损、装夹偏差|处理建议|重新对刀、检查夹具定位"}
+{"task": "hours", "mold_type": "塑胶模", "process": "试模", "output": "2小时"}
+{"task": "route", "mold_type": "五金模", "cavity": "1腔", "material": "DC53", "output": "CNC粗加工→热处理→CNC精加工→线切割→钳工组装→试模"}
+{"task": "issue", "symptom": "来料延迟", "process": "全部", "mold_type": "塑胶模", "output": "供应商产能不足、物流延误|处理建议|提前锁定库存、开发备用供应商"}
+{"task": "route", "mold_type": "五金模", "cavity": "4腔", "material": "Cr12MoV", "output": "CNC粗加工→热处理→线切割→钳工组装→试模"}
+{"task": "hours", "mold_type": "塑胶模", "process": "钳工组装", "output": "6小时"}
+{"task": "route", "mold_type": "五金模", "cavity": "1腔", "material": "Cr12MoV", "output": "CNC粗加工→线切割→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "2腔", "material": "2738", "output": "CNC粗加工→热处理→CNC精加工→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "1腔", "material": "D2", "output": "CNC粗加工→线切割→抛光→钳工组装→试模"}
+{"task": "hours", "mold_type": "五金模", "process": "热处理", "output": "5小时"}
+{"task": "hours", "mold_type": "塑胶模", "process": "钳工组装", "output": "5小时"}
+{"task": "issue", "symptom": "来料延迟", "process": "全部", "mold_type": "压铸模", "output": "供应商产能不足、物流延误|处理建议|提前锁定库存、开发备用供应商"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "1腔", "material": "2311", "output": "CNC粗加工→CNC精加工→热处理→磨削→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "4腔", "material": "SKD11", "output": "CNC粗加工→线切割→EDM放电→抛光→钳工组装→试模"}
+{"task": "hours", "mold_type": "塑胶模", "process": "磨削", "output": "2小时"}
+{"task": "issue", "symptom": "试模飞边", "mold_type": "塑胶模", "output": "分型面贴合不良、锁模力不足|处理建议|安排钳工配模、重新调整锁模参数"}
+{"task": "issue", "symptom": "刀具磨损", "process": "CNC精加工", "mold_type": "塑胶模", "output": "切削参数过激进、刀具涂层脱落|处理建议|优化切削参数、更换涂层刀具"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "1腔", "material": "2311", "output": "CNC粗加工→CNC精加工→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "8腔", "material": "DC53", "output": "CNC粗加工→CNC精加工→线切割→抛光→钳工组装→试模"}
+{"task": "hours", "mold_type": "压铸模", "process": "试模", "output": "4小时"}
+{"task": "route", "mold_type": "压铸模", "cavity": "2腔", "material": "H13", "output": "CNC粗加工→热处理→CNC精加工→磨削→钳工组装→试模"}
+{"task": "hours", "mold_type": "五金模", "process": "试模", "output": "2小时"}
+{"task": "route", "mold_type": "压铸模", "cavity": "2腔", "material": "SKD61", "output": "CNC粗加工→热处理→CNC精加工→磨削→EDM放电→线切割→钳工组装→试模"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "8腔", "material": "P20", "output": "CNC粗加工→CNC精加工→热处理→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "压铸模", "cavity": "4腔", "material": "H13", "output": "CNC粗加工→热处理→CNC精加工→磨削→EDM放电→钳工组装→试模"}
+{"task": "issue", "symptom": "表面粗糙", "process": "CNC精加工", "mold_type": "五金模", "output": "刀具钝化、切削参数不当|处理建议|更换锋利刀具、优化切削参数"}
+{"task": "hours", "mold_type": "五金模", "process": "磨削", "output": "2小时"}
+{"task": "issue", "symptom": "表面粗糙", "process": "CNC精加工", "mold_type": "塑胶模", "output": "刀具钝化、切削参数不当|处理建议|更换锋利刀具、优化切削参数"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "1腔", "material": "718H", "output": "CNC粗加工→CNC精加工→EDM放电→线切割→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "1腔", "material": "Cr12MoV", "output": "CNC粗加工→CNC精加工→线切割→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "1腔", "material": "2311", "output": "CNC粗加工→CNC精加工→EDM放电→线切割→抛光→钳工组装→试模"}
+{"task": "issue", "symptom": "尺寸偏差", "process": "CNC精加工", "mold_type": "压铸模", "output": "刀具磨损、装夹偏差|处理建议|重新对刀、检查夹具定位"}
+{"task": "hours", "mold_type": "压铸模", "process": "钳工组装", "output": "8小时"}
+{"task": "route", "mold_type": "五金模", "cavity": "8腔", "material": "SKD11", "output": "CNC粗加工→线切割→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "1腔", "material": "P20", "output": "CNC粗加工→CNC精加工→EDM放电→抛光→钳工组装→试模"}
+{"task": "hours", "mold_type": "塑胶模", "process": "CNC精加工", "output": "9小时"}
+{"task": "hours", "mold_type": "压铸模", "process": "钳工组装", "output": "6小时"}
+{"task": "route", "mold_type": "五金模", "cavity": "4腔", "material": "718", "output": "CNC粗加工→线切割→抛光→钳工组装→试模"}
+{"task": "hours", "mold_type": "塑胶模", "process": "CNC粗加工", "output": "6小时"}
+{"task": "issue", "symptom": "尺寸偏差", "process": "EDM放电", "mold_type": "塑胶模", "output": "电极损耗、放电间隙设置不当|处理建议|修整电极、调整放电参数"}
+{"task": "issue", "symptom": "表面粗糙", "process": "抛光", "mold_type": "五金模", "output": "砂纸粒度选择不当、抛光方向混乱|处理建议|更换合适砂纸、统一抛光方向"}
+{"task": "hours", "mold_type": "塑胶模", "process": "试模", "output": "3小时"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "2腔", "material": "NAK80", "output": "CNC粗加工→CNC精加工→热处理→EDM放电→线切割→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "4腔", "material": "718", "output": "CNC粗加工→线切割→EDM放电→抛光→钳工组装→试模"}
+{"task": "issue", "symptom": "刀具磨损", "process": "CNC粗加工", "mold_type": "塑胶模", "output": "切削时间过长、冷却液不足|处理建议|更换新刀具、检查冷却系统"}
+{"task": "route", "mold_type": "五金模", "cavity": "4腔", "material": "Cr12MoV", "output": "CNC粗加工→CNC精加工→线切割→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "8腔", "material": "S136", "output": "CNC粗加工→CNC精加工→热处理→磨削→EDM放电→抛光→钳工组装→试模"}
+{"task": "issue", "symptom": "试模粘模", "mold_type": "压铸模", "output": "喷涂不足、模具表面粗糙|处理建议|优化喷涂工艺、抛光型腔"}
+{"task": "route", "mold_type": "五金模", "cavity": "2腔", "material": "DC53", "output": "CNC粗加工→线切割→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "压铸模", "cavity": "2腔", "material": "8407", "output": "CNC粗加工→热处理→CNC精加工→磨削→EDM放电→线切割→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "2腔", "material": "Cr12MoV", "output": "CNC粗加工→线切割→抛光→钳工组装→试模"}
+{"task": "issue", "symptom": "表面粗糙", "process": "抛光", "mold_type": "压铸模", "output": "砂纸粒度选择不当、抛光方向混乱|处理建议|更换合适砂纸、统一抛光方向"}
+{"task": "issue", "symptom": "崩刀", "process": "CNC粗加工", "mold_type": "塑胶模", "output": "刀具材质不符、切削速度过快|处理建议|更换适配刀具、降低切削速度"}
+{"task": "hours", "mold_type": "压铸模", "process": "抛光", "output": "3小时"}
+{"task": "issue", "symptom": "机台故障", "process": "CNC精加工", "mold_type": "压铸模", "output": "伺服电机异常、丝杠间隙过大|处理建议|检修伺服系统、调整丝杠间隙"}
+{"task": "issue", "symptom": "尺寸偏差", "process": "EDM放电", "mold_type": "压铸模", "output": "电极损耗、放电间隙设置不当|处理建议|修整电极、调整放电参数"}
+{"task": "route", "mold_type": "五金模", "cavity": "4腔", "material": "718", "output": "CNC粗加工→热处理→线切割→钳工组装→试模"}
+{"task": "hours", "mold_type": "压铸模", "process": "钳工组装", "output": "7小时"}
+{"task": "route", "mold_type": "压铸模", "cavity": "8腔", "material": "DAC", "output": "CNC粗加工→热处理→CNC精加工→磨削→EDM放电→钳工组装→试模"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "2腔", "material": "718H", "output": "CNC粗加工→CNC精加工→热处理→EDM放电→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "压铸模", "cavity": "2腔", "material": "8407", "output": "CNC粗加工→热处理→CNC精加工→线切割→钳工组装→试模"}
+{"task": "route", "mold_type": "压铸模", "cavity": "4腔", "material": "2344", "output": "CNC粗加工→热处理→CNC精加工→EDM放电→线切割→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "1腔", "material": "718", "output": "CNC粗加工→CNC精加工→线切割→抛光→钳工组装→试模"}
+{"task": "route", "mold_type": "五金模", "cavity": "8腔", "material": "DC53", "output": "CNC粗加工→热处理→线切割→钳工组装→试模"}
+{"task": "hours", "mold_type": "塑胶模", "process": "抛光", "output": "2小时"}
+{"task": "issue", "symptom": "崩刀", "process": "CNC粗加工", "mold_type": "压铸模", "output": "刀具材质不符、切削速度过快|处理建议|更换适配刀具、降低切削速度"}
+{"task": "route", "mold_type": "五金模", "cavity": "4腔", "material": "718", "output": "CNC粗加工→CNC精加工→线切割→抛光→钳工组装→试模"}
+{"task": "issue", "symptom": "试模粘模", "mold_type": "塑胶模", "output": "脱模斜度不足、模温过高|处理建议|增加脱模斜度、降低模温"}
+{"task": "route", "mold_type": "塑胶模", "cavity": "8腔", "material": "P20", "output": "CNC粗加工→CNC精加工→热处理→磨削→EDM放电→抛光→钳工组装→试模"}
+{"task": "issue", "symptom": "崩刀", "process": "CNC精加工", "mold_type": "五金模", "output": "进给量过大、刀具悬伸过长|处理建议|降低进给量、缩短刀具悬伸"}
+{"task": "route", "mold_type": "压铸模", "cavity": "1腔", "material": "H13", "output": "CNC粗加工→热处理→CNC精加工→EDM放电→线切割→钳工组装→试模"}
+{"task": "hours", "mold_type": "五金模", "process": "抛光", "output": "2小时"}
+{"task": "route", "mold_type": "五金模", "cavity": "2腔", "material": "SKD11", "output": "CNC粗加工→CNC精加工→线切割→抛光→钳工组装→试模"}

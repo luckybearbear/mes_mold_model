@@ -1,0 +1,16 @@
+# 模具MES微缩Transformer小模型 - 基础配置
+model:
+  vocab_size: 8192
+  d_model: 128
+  n_heads: 4
+  n_layers: 4
+  seq_len: 256
+  dropout: 0.1
+
+tokenizer:
+  type: "char"
+  special_tokens:
+    - "<pad>"
+    - "<unk>"
+    - "<bos>"
+    - "<eos>"
